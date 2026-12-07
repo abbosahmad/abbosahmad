@@ -16,7 +16,7 @@ Python backend and AI developer from Tashkent, Uzbekistan. I build and run produ
 
 How it runs: one Python backend serves the bot, the web API and the Mini App. Heavy work (LLM calls, document rendering, translation) runs in Celery workers. Everything ships with Docker Compose on a Linux server, with staging, database migrations, CI checks and security scanning.
 
-Case study: [osonpdf-showcase](https://github.com/abbosahmad/osonpdf-showcase) (the source code is private).
+Case study: [darsdosh](https://github.com/abbosahmad/darsdosh) (the source code is private).
 
 ### Stack
 
@@ -36,4 +36,5 @@ Case study: [osonpdf-showcase](https://github.com/abbosahmad/osonpdf-showcase) (
 ### Contact
 
 - Email: abbospcc@gmail.com
+- Telegram: [@abboscode](https://t.me/abboscode)
 - Upwork: [profile](https://www.upwork.com/freelancers/~015a754b7ac9da6a9b)
