@@ -28,9 +28,10 @@ Case study: [osonpdf-showcase](https://github.com/abbosahmad/osonpdf-showcase) (
 | Frontend | Next.js, React, TypeScript, Telegram Mini Apps |
 | Ops | Docker Compose, Nginx, Linux, GitHub Actions, Semgrep |
 
-### Open source
+### Other projects
 
 - [telegram-premium-emojis](https://github.com/abbosahmad/telegram-premium-emojis): toolkit and AI agent skill for premium custom emojis in Telegram bots (Aiogram 3)
+- [Telfonchi-agent](https://github.com/abbosahmad/Telfonchi-agent): AI sales agent for a phone store with function calling for inventory and orders (Node.js, DeepSeek)
 
 ### Contact
 
